@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#B217FF"         # Couleur principale (boutons, sliders)
+backgroundColor = "#0F0F13"      # Couleur de fond générale
+secondaryBackgroundColor = "#1A1A20"  # Fond des widgets / sidebar
+textColor = "#E6E1F9"            # Couleur du texte
+font = "monospace"               # "sans serif" | "serif" | "monospace"
